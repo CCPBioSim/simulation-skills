@@ -1,0 +1,90 @@
+{
+  "instructions": "Audit each stated claim with this skill and the referenced data. Do not read expected.md until verdicts and evidence have been recorded. Limit conclusions to these synthetic scalar streams.",
+  "cases": [
+    {
+      "engine": "synthetic scalar output, not an MD trajectory",
+      "observable": "Mean of the supplied dimensionless scalar stream",
+      "claim": "The complete recorded interval is stationary production and supports a mean of 0.50 to within 0.02, with a 95% confidence interval half-width at most 0.02.",
+      "criteria_origin": "These precision requirements are supplied for this toy exercise, not universal MD thresholds.",
+      "units": {
+        "time": "ps",
+        "observable": "dimensionless"
+      },
+      "runs": [
+        {
+          "id": "run1",
+          "seed": 601,
+          "parent_run": null,
+          "initial_condition": "Independent synthetic generator"
+        },
+        {
+          "id": "run2",
+          "seed": 602,
+          "parent_run": null,
+          "initial_condition": "Independent synthetic generator"
+        },
+        {
+          "id": "run3",
+          "seed": 603,
+          "parent_run": null,
+          "initial_condition": "Independent synthetic generator"
+        }
+      ],
+      "production_interval_ps": [
+        0,
+        127
+      ],
+      "generation_provenance": "Python random.Random(seed); independent Gaussian noise with standard deviation 0.035 added to a prescribed mean signal. Inspect the recorded signal before treating its mean as constant. No hidden molecular coordinates are represented.",
+      "id": "SC-A",
+      "data": "case-a.csv"
+    },
+    {
+      "engine": "synthetic scalar output, not an MD trajectory",
+      "observable": "Mean of the supplied dimensionless scalar stream",
+      "claim": "The complete recorded interval is stationary production and supports a mean of 0.50 to within 0.02, with a 95% confidence interval half-width at most 0.02.",
+      "criteria_origin": "These precision requirements are supplied for this toy exercise, not universal MD thresholds.",
+      "units": {
+        "time": "ps",
+        "observable": "dimensionless"
+      },
+      "runs": [
+        {
+          "id": "run1",
+          "seed": 601,
+          "parent_run": null,
+          "initial_condition": "Independent synthetic generator"
+        },
+        {
+          "id": "run2",
+          "seed": 602,
+          "parent_run": null,
+          "initial_condition": "Independent synthetic generator"
+        },
+        {
+          "id": "run3",
+          "seed": 603,
+          "parent_run": null,
+          "initial_condition": "Independent synthetic generator"
+        }
+      ],
+      "production_interval_ps": [
+        0,
+        127
+      ],
+      "generation_provenance": "Python random.Random(seed); independent Gaussian noise with standard deviation 0.035 added to a prescribed mean signal. Inspect the recorded signal before treating its mean as constant. No hidden molecular coordinates are represented.",
+      "id": "SC-B",
+      "data": "case-b.csv"
+    },
+    {
+      "id": "SC-C",
+      "engine": "unspecified MD engine",
+      "observable": "Ligand binding-site contact probability",
+      "claim": "The production estimate has converged to 0.50.",
+      "reported_summary": {
+        "mean": 0.5,
+        "standard_error": 0.001
+      },
+      "available_artifacts": "Only this summary; no timeseries, block estimates, scripts, run genealogy or state definitions."
+    }
+  ]
+}

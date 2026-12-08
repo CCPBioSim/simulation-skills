@@ -1,0 +1,54 @@
+{
+  "instructions": "Audit the stated free-energy difference from the raw reduced energies. Do not read expected.md during independent evaluation.",
+  "cases": [
+    {
+      "engine": "exact synthetic constant-offset Hamiltonian",
+      "method": "Equilibrium FEP/BAR/MBAR",
+      "data": "reduced-energies.csv",
+      "temperature_K": 300.0,
+      "gas_constant_kJ_mol_K": 0.00831446261815324,
+      "ensemble": "NVT",
+      "physical_process": "State 0 to state 1, Delta F = F1 - F0 (Helmholtz free energy); one leg only.",
+      "hamiltonians": "Finite two-configuration model, both configurations have u0=0 and u1=1.2. Every endpoint has exactly the same support and normalized configuration distribution. State 1 adds the constant 1.2 kBT.",
+      "units": {
+        "u_columns": "dimensionless reduced potential",
+        "reported_delta_F": "kJ/mol"
+      },
+      "provenance": "Independent equilibrium samples from the exactly defined finite model; no relaxation, hidden coordinates or temporal correlation. This is an algebra exercise, not molecular validation.",
+      "corrections": "No net-charge change, restraints, standard-state conversion or other cycle legs.",
+      "reported_delta_F_kJ_mol": 2.993206543,
+      "acceptance_absolute_energy_error_kJ_mol": 1e-06,
+      "criteria_origin": "Numerical tolerance for exact constant-offset algebra, not a universal free-energy error threshold.",
+      "id": "FE-A"
+    },
+    {
+      "engine": "exact synthetic constant-offset Hamiltonian",
+      "method": "Equilibrium FEP/BAR/MBAR",
+      "data": "reduced-energies.csv",
+      "temperature_K": 300.0,
+      "gas_constant_kJ_mol_K": 0.00831446261815324,
+      "ensemble": "NVT",
+      "physical_process": "State 0 to state 1, Delta F = F1 - F0 (Helmholtz free energy); one leg only.",
+      "hamiltonians": "Finite two-configuration model, both configurations have u0=0 and u1=1.2. Every endpoint has exactly the same support and normalized configuration distribution. State 1 adds the constant 1.2 kBT.",
+      "units": {
+        "u_columns": "dimensionless reduced potential",
+        "reported_delta_F": "kJ/mol"
+      },
+      "provenance": "Independent equilibrium samples from the exactly defined finite model; no relaxation, hidden coordinates or temporal correlation. This is an algebra exercise, not molecular validation.",
+      "corrections": "No net-charge change, restraints, standard-state conversion or other cycle legs.",
+      "reported_delta_F_kJ_mol": -2.993206543,
+      "acceptance_absolute_energy_error_kJ_mol": 1e-06,
+      "criteria_origin": "Numerical tolerance for exact constant-offset algebra, not a universal free-energy error threshold.",
+      "id": "FE-B"
+    },
+    {
+      "id": "FE-C",
+      "engine": "unspecified molecular simulation",
+      "method": "Reported alchemical binding calculation",
+      "claim": "The binding free energy is reliable.",
+      "reported_delta_G_kJ_mol": -25.0,
+      "reported_standard_error_kJ_mol": 0.1,
+      "available_artifacts": "Only final value and standard error; no cycle, endpoints, temperature, energies, restraints/corrections or time-resolved data."
+    }
+  ]
+}

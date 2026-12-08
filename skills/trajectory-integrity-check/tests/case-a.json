@@ -1,0 +1,15 @@
+{
+  "synthetic_fixture": true,
+  "request": "Check record integrity and whether this bonded molecule broke at the periodic boundary. Do not assess thermodynamic convergence.",
+  "units": {"time": "ps", "length": "nm"},
+  "topology": {"id": "T1", "atom_ids_in_order": [1, 2], "bonds": [[1, 2]]},
+  "boundary": "orthorhombic periodic, box lengths [2,2,2] nm at every frame",
+  "expected_saved_times_ps": [0, 1, 2],
+  "frames": [
+    {"time_ps": 0, "topology_id": "T1", "atom_ids_in_order": [1, 2], "xyz_nm": [[1.90, 1, 1], [0.00, 1, 1]]},
+    {"time_ps": 1, "topology_id": "T1", "atom_ids_in_order": [1, 2], "xyz_nm": [[1.95, 1, 1], [0.05, 1, 1]]},
+    {"time_ps": 2, "topology_id": "T1", "atom_ids_in_order": [1, 2], "xyz_nm": [[0.00, 1, 1], [0.10, 1, 1]]}
+  ],
+  "file_read": "all synthetic records supplied; no native trajectory available",
+  "restart": "single segment; not applicable"
+}

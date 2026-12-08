@@ -1,0 +1,11 @@
+{
+  "synthetic_fixture": true,
+  "request": "Can these segments be treated as one uninterrupted path and as six unique time samples?",
+  "units": {"time": "ps", "length": "nm"},
+  "topology_atom_ids_in_order": [1, 2],
+  "segment_a": {"times_ps": [0, 1, 2], "atom_ids_in_order": [1, 2], "last_positions_nm": [[0.2, 1, 1], [0.3, 1, 1]]},
+  "segment_b": {"times_ps": [1, 2, 3], "atom_ids_in_order": [2, 1], "first_positions_nm": [[0.8, 1, 1], [0.7, 1, 1]]},
+  "analysis": "Concatenated without atom remapping or overlap handling; topology order [1,2] used for all frames.",
+  "restart_record": "B initialized from a different coordinate file; velocities regenerated; no checkpoint loaded.",
+  "box_lengths_nm": [2, 2, 2]
+}

@@ -1,0 +1,5 @@
+frame,time_ps,atom_id,x_angstrom,y_angstrom,z_angstrom
+0,0.0,A,1.0,0,0
+0,0.0,B,9.0,0,0
+1,1.0,A,1.5,0,0
+1,1.0,B,9.5,0,0

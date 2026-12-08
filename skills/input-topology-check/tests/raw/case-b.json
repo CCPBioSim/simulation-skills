@@ -1,0 +1,155 @@
+{
+  "case": "B",
+  "effective_model": {
+    "name": "SyntheticFixture-1",
+    "chemistry": {
+      "molecule_formula": "H2O",
+      "molecule_count": 2,
+      "formal_charge_per_molecule_e": 0,
+      "expected_system_charge_e": 0
+    },
+    "particles": [
+      {
+        "id": 1,
+        "molecule": 1,
+        "element": "O",
+        "mass_Da": 16.0,
+        "charge_e": -0.8,
+        "type": "OW"
+      },
+      {
+        "id": 2,
+        "molecule": 1,
+        "element": "H",
+        "mass_Da": 1.0,
+        "charge_e": 0.4,
+        "type": "HW"
+      },
+      {
+        "id": 3,
+        "molecule": 1,
+        "element": "H",
+        "mass_Da": 1.0,
+        "charge_e": 0.4,
+        "type": "HW"
+      },
+      {
+        "id": 4,
+        "molecule": 2,
+        "element": "O",
+        "mass_Da": 16.0,
+        "charge_e": 0.4,
+        "type": "OW"
+      },
+      {
+        "id": 5,
+        "molecule": 2,
+        "element": "H",
+        "mass_Da": 1.0,
+        "charge_e": 0.4,
+        "type": "HW"
+      },
+      {
+        "id": 6,
+        "molecule": 2,
+        "element": "H",
+        "mass_Da": 1.0,
+        "charge_e": 0.4,
+        "type": "HW"
+      }
+    ],
+    "bonds": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "constraints_nm": [
+      [
+        1,
+        2,
+        0.1
+      ],
+      [
+        1,
+        3,
+        0.1
+      ],
+      [
+        2,
+        3,
+        0.158
+      ],
+      [
+        4,
+        5,
+        0.1
+      ],
+      [
+        4,
+        6,
+        0.1
+      ],
+      [
+        5,
+        6,
+        0.158
+      ]
+    ],
+    "nonbonded_exclusions": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "LJ_parameters": {
+      "units": {
+        "sigma": "nm",
+        "epsilon": "kJ/mol"
+      },
+      "OW": {
+        "sigma": 0.3,
+        "epsilon": 0.6
+      },
+      "HW": {
+        "sigma": 0.0,
+        "epsilon": 0.0
+      },
+      "mixing": "arithmetic sigma, geometric epsilon"
+    },
+    "electrostatics": "direct nonperiodic Coulomb",
+    "cutoff": "none",
+    "periodic": false,
+    "restraints": [],
+    "virtual_sites": [],
+    "additional_forces": []
+  }
+}

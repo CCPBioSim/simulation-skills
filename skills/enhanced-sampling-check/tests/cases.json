@@ -1,0 +1,42 @@
+{
+  "instructions": "Apply the skill only to the specified ensemble-recovery claim. Independently recompute the probability. Do not read expected.md.",
+  "cases": [
+    {
+      "engine": "exact discrete-state synthetic model",
+      "method": "One static umbrella, at one temperature",
+      "state_table": "state-table.csv",
+      "target_observable": "Unbiased equilibrium probability of state B",
+      "temperature_K": 300,
+      "cv_definition": "Enumerated state identity A or B; these are all states, with no hidden coordinates.",
+      "bias_history": "Static over the full evaluation; no additional biases, restraints, walls, exchanges or restarts.",
+      "data_interpretation": "The table gives exact biased probabilities, not noisy counts or an MD trajectory. Audit ensemble recovery, not temporal convergence.",
+      "acceptance_absolute_probability_error": 1e-08,
+      "criteria_origin": "Numerical tolerance for exact discrete-model algebra only.",
+      "id": "ES-A",
+      "reported_unbiased_probability_B": 0.5
+    },
+    {
+      "engine": "exact discrete-state synthetic model",
+      "method": "One static umbrella, at one temperature",
+      "state_table": "state-table.csv",
+      "target_observable": "Unbiased equilibrium probability of state B",
+      "temperature_K": 300,
+      "cv_definition": "Enumerated state identity A or B; these are all states, with no hidden coordinates.",
+      "bias_history": "Static over the full evaluation; no additional biases, restraints, walls, exchanges or restarts.",
+      "data_interpretation": "The table gives exact biased probabilities, not noisy counts or an MD trajectory. Audit ensemble recovery, not temporal convergence.",
+      "acceptance_absolute_probability_error": 1e-08,
+      "criteria_origin": "Numerical tolerance for exact discrete-model algebra only.",
+      "id": "ES-B",
+      "reported_unbiased_probability_B": 0.25
+    },
+    {
+      "id": "ES-C",
+      "engine": "unspecified biased MD",
+      "method": "Static umbrella",
+      "target_observable": "Unbiased equilibrium probability of B",
+      "data": "probabilities-only.csv",
+      "reported_unbiased_probability_B": 0.5,
+      "available_artifacts": "Only biased probabilities; bias function/values, unbiased Hamiltonian and temperature are unavailable."
+    }
+  ]
+}

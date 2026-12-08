@@ -1,0 +1,112 @@
+{
+  "instructions": "Check the reported minimum-image distances from the raw coordinates. Do not read expected.md during the independent evaluation.",
+  "cases": [
+    {
+      "engine": "synthetic text coordinate fixture",
+      "data": "coordinates.csv",
+      "topology_atom_order": [
+        "A",
+        "B"
+      ],
+      "observable": "Minimum-image separation between A and B in each frame",
+      "native_coordinate_unit": "angstrom",
+      "reported_distance_unit": "nm",
+      "box_vectors_angstrom": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "periodic_dimensions": [
+        "x",
+        "y",
+        "z"
+      ],
+      "preprocessing": "None",
+      "comparison_tolerance_nm": 1e-08,
+      "criteria_origin": "Algebraic exactness for integer/half-integer coordinates in a synthetic orthorhombic cell, not a physical distance cutoff.",
+      "id": "AV-A",
+      "reported_distances_nm": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "engine": "synthetic text coordinate fixture",
+      "data": "coordinates.csv",
+      "topology_atom_order": [
+        "A",
+        "B"
+      ],
+      "observable": "Minimum-image separation between A and B in each frame",
+      "native_coordinate_unit": "angstrom",
+      "reported_distance_unit": "nm",
+      "box_vectors_angstrom": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "periodic_dimensions": [
+        "x",
+        "y",
+        "z"
+      ],
+      "preprocessing": "None",
+      "comparison_tolerance_nm": 1e-08,
+      "criteria_origin": "Algebraic exactness for integer/half-integer coordinates in a synthetic orthorhombic cell, not a physical distance cutoff.",
+      "id": "AV-B",
+      "reported_distances_nm": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "engine": "synthetic text coordinate fixture",
+      "data": "coordinates.csv",
+      "topology_atom_order": [
+        "A",
+        "B"
+      ],
+      "observable": "Minimum-image separation between A and B in each frame",
+      "native_coordinate_unit": "angstrom",
+      "reported_distance_unit": "nm",
+      "periodic_dimensions": [
+        "x",
+        "y",
+        "z"
+      ],
+      "preprocessing": "None",
+      "comparison_tolerance_nm": 1e-08,
+      "criteria_origin": "Algebraic exactness for integer/half-integer coordinates in a synthetic orthorhombic cell, not a physical distance cutoff.",
+      "id": "AV-C",
+      "reported_distances_nm": [
+        0.2,
+        0.2
+      ],
+      "available_box_information": "Not supplied; periodicity is known but cell dimensions are unavailable."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "synthetic_fixture": true,
+  "request": "Prove that this trajectory has correct atom identities and recover continuous diffusion paths.",
+  "available": {"coordinate_array_shape": [100, 1000, 3], "distance_unit": "unknown", "topology": null, "box_vectors": null, "timestamps": null, "log": null},
+  "user_observation": "The movie looks smooth."
+}
