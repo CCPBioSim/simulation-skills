@@ -68,3 +68,7 @@ By contributing you agree that your contribution is released under the repositor
 ## Code of conduct
 
 All contributors are expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). Scientific disagreement about thresholds is expected and welcome, as long as it is backed by evidence.
+
+## Working with AI agents
+
+Agents and people contribute here under the same rules; see [AGENTS.md](AGENTS.md). Every pull request runs CI (`scripts/validate_skills.py` and each skill's `tests/test_*.py`), and a person merges.

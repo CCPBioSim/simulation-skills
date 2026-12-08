@@ -1,0 +1,19 @@
+# Code owners are automatically requested for review on pull requests.
+# TODO(maintainers): replace the placeholders with real GitHub usernames or
+# teams, uncomment, and enable "Require review from Code Owners" in the branch
+# protection rule for main. Until then this file has no effect.
+#
+# Format: <pattern>  <owner> [<owner> ...]
+#
+# Default owners for everything:
+# *                         @OWNER-ONE @OWNER-TWO
+#
+# Repository rules, CI and agent instructions need a maintainer:
+# /.github/                 @OWNER-ONE
+# /AGENTS.md                @OWNER-ONE
+# /CLAUDE.md                @OWNER-ONE
+# /CODE_OF_CONDUCT.md       @OWNER-ONE
+# /LICENSE                  @OWNER-ONE
+#
+# Optionally assign scientific owners to skill areas, for example:
+# /skills/free-energy-check/       @FREE-ENERGY-EXPERT
