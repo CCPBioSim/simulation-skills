@@ -4,7 +4,7 @@ A community collection of [agent skills](https://agentskills.io) for **quality c
 
 Existing MD agents and skills mostly automate *running* simulations (setup, production, analysis). The skills here focus on the other question: **can this simulation be trusted?** Each skill packages one QC task (what to check, how to check it, how to interpret the result) so that an AI coding agent, or a human, can apply it consistently.
 
-> Status: initial collection of ten QC skills with synthetic decision tests. Native-engine integration and real-trajectory validation remain future work. See the [MD audit guide](docs/md-audit-guide.md), [validation record](docs/validation.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
+> Status: initial collection of eleven QC skills with synthetic decision tests. Native-engine integration and real-trajectory validation remain future work. See the [MD audit guide](docs/md-audit-guide.md), [validation record](docs/validation.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Repository layout
 
@@ -21,6 +21,7 @@ Each skill answers a focused reliability question. Use the [audit guide](docs/md
 
 | Skill | What it checks |
 |---|---|
+| [Setup review](skills/simulation-setup-review/SKILL.md) | Before or during setup: ensemble, cutoffs, thermostat/barostat, time step and run protocol against the LiveCoMS checklist |
 | [Input and topology](skills/input-topology-check/SKILL.md) | Chemical identity, effective parameters, charges, mapping, water/ion compatibility |
 | [Force-field suitability](skills/forcefield-suitability-check/SKILL.md) | Model limitations, independent benchmarks, experiment, sensitivity to assumptions |
 | [Run health](skills/run-health-check/SKILL.md) | Numerical failures, effective settings, integration accuracy, ensemble control |

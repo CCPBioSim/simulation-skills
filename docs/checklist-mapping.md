@@ -16,3 +16,16 @@ Primary source: *Reliability and reproducibility checklist for molecular dynamic
 The four numbered sections above were checked against the full published checklist. Setup and equilibration are cross-cutting subtopics, not additional numbered sections. The source's publication-specific replica recommendation is not used here as a universal convergence certificate: applicability, precision and sampling evidence must still be assessed for each claim.
 
 This mapping describes coverage, not compliance certification. See the [audit guide](md-audit-guide.md) and [validation record](validation.md) for scope and limitations.
+
+## LiveCoMS "Best Practices for Foundations in Molecular Simulations" (Braun et al. 2019)
+
+Source: doi:10.33011/livecoms.1.1.5957 (CC BY 4.0). Its checklist (paper page 23) covers *setup*, and is implemented by `simulation-setup-review`. Group headings were reconstructed from a garbled PDF text layer and should be verified against the paper.
+
+| Checklist group | Covered by |
+|---|---|
+| Take stock of your plans | `simulation-setup-review` (items that need user judgement) |
+| Prepare to implement your plan / critical decisions | `simulation-setup-review`; the force-field reproduction test is a test item; `input-topology-check` for the effective system |
+| Determine handling of cutoffs | `simulation-setup-review` |
+| Settings for the desired ensemble | `simulation-setup-review`; `run-health-check` for the effective settings of a completed run |
+| Time step, stability, energy drift | `simulation-setup-review`; `run-health-check` (NVE conservation test) |
+| Run protocol (minimise, equilibrate, production) | `simulation-setup-review`, `equilibration-check` |

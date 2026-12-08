@@ -19,6 +19,7 @@ Only supply what is available. The audit should proceed with usable evidence and
 
 | Question and failure modes | Skill |
 |---|---|
+| Before or during setup: wrong ensemble, thermostat or barostat that gives the wrong distribution, truncated long-range electrostatics, cutoffs too large for the box, untested time step, no equilibration plan, and an unexamined decision to use MD at all | [Setup review](../skills/simulation-setup-review/SKILL.md) |
 | Wrong sequence, mutation, assembly, protonation, tautomer, stereochemistry, missing atoms/cofactors, wrong disulfide/covalent bonds, bad ligand mapping, incorrect charge or mass | [Input and topology](../skills/input-topology-check/SKILL.md) |
 | Missing/guessed parameters, unintended overrides, incompatible water/ion sets, changed 1–4 scaling/exclusions, LJ conventions, custom forces or topology conversion errors | [Input and topology](../skills/input-topology-check/SKILL.md) |
 | Inadequate ligand torsions/charges, unsuitable metal model, absent polarization or chemical reactions, poor transferability, validation against the wrong observable or conditions | [Force-field suitability](../skills/forcefield-suitability-check/SKILL.md) |

@@ -41,6 +41,13 @@ The equilibration positive case supplies within-block standard errors without a 
 
 Future contributions should add independently reviewable real-data examples, especially for engine-specific metadata and specialized models, and record the exact model identifier when available. Passing these decision tests does not certify that a future agent will detect every scientific or implementation error.
 
+## Additions after the initial record
+
+Added by a later contribution (agent: Claude, model `claude-sonnet-5-5`). These changes are not covered by the decision-test record above.
+
+- `equilibration-check` gained a helper, `scripts/equilibration_detect.py` (maximum-effective-samples equilibration detection, Chodera 2016), and `tests/test_synthetic.py`. The tests generate synthetic series: an exponential transient, an already-stationary series, a persistent linear drift, an OpenMM-style CSV and a NaN input. All pass. The drift case showed that detection trims a persistent drift, so the discard fraction and a whole-series drift statistic are reported and the skill text says to treat them as evidence of continuing relaxation. The three decision cases in `tests/cases.md` were not re-run against the edited `SKILL.md`; only wording about the helper was added.
+- `simulation-setup-review` is a new skill adapted from the checklist in Braun et al., *Living J. Comput. Mol. Sci.* 1, 5957 (2019). It includes `scripts/extract_settings.py` (GROMACS `.mdp` and AMBER `mdin` settings and flags) with `tests/test_extract.py` on hand-written inputs, which pass. It has **not** been forward-tested with positive, negative and missing-evidence decision cases, and has not been run on real input files or by another agent. The checklist wording was recovered from a PDF with a garbled text layer; verify it against the paper. The OpenMM, NAMD and LAMMPS parameter names in its reference file are from memory.
+
 ## Repeating the decision tests
 
 Select one skill and provide its `SKILL.md`, referenced guidance, and the case inputs under `tests/` to an evaluator. For `input-topology-check`, also include `tests/raw/intended-model.json`. Do not provide `expected.md` until the evaluator has recorded its answer. Compare verdict, numerical evidence, applicability, caveats, and proposed next action; ensure source inputs were preserved. Retain disagreements as review evidence rather than editing the case to force a desired pass.
