@@ -6,7 +6,7 @@
 # Format: <pattern>  <owner> [<owner> ...]
 #
 # Default owners for everything:
-# *                         @OWNER-ONE @OWNER-TWO
+*                         @ppxasjsm @rostaresearch
 #
 # Repository rules, CI and agent instructions need a maintainer:
 # /.github/                 @OWNER-ONE
