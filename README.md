@@ -4,7 +4,7 @@ A community collection of [agent skills](https://agentskills.io) for **quality c
 
 Existing MD agents and skills mostly automate *running* simulations (setup, production, analysis). The skills here focus on the other question: **can this simulation be trusted?** Each skill packages one QC task (what to check, how to check it, how to interpret the result) so that an AI coding agent, or a human, can apply it consistently.
 
-> Status: initial collection of eleven QC skills with synthetic decision tests. Native-engine integration and real-trajectory validation remain future work. See the [MD audit guide](docs/md-audit-guide.md), [validation record](docs/validation.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
+> Status: initial collection of twelve QC skills with synthetic decision tests. Native-engine integration and real-trajectory validation remain future work. See the [MD audit guide](docs/md-audit-guide.md), [validation record](docs/validation.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Repository layout
 
@@ -31,6 +31,7 @@ Each skill answers a focused reliability question. Use the [audit guide](docs/md
 | [Analysis validity](skills/analysis-validity-check/SKILL.md) | Selections, transformations, units, estimators, interpretation and kinetic claims |
 | [Enhanced sampling](skills/enhanced-sampling-check/SKILL.md) | Bias definitions, history, exploration, reweighting and replica exchange |
 | [Free energies](skills/free-energy-check/SKILL.md) | Endpoints, overlap, estimator assumptions, corrections and uncertainty |
+| [QM/MM](skills/qmmm-check/SKILL.md) | QM method validation, QM region and boundary, embedding, starting structures, path continuity, sampling and reporting of QM/MM calculations |
 | [Reproducibility](skills/reproducibility-check/SKILL.md) | Effective inputs, dependencies, seeds, restart genealogy, data-to-result provenance |
 
 ## Using a skill
